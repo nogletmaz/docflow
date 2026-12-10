@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка документа. EVISE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="documents.html">EVISE</a>
+  <span class="subtitle">Согласование документов, модули документооборота и хранения версий</span>
+  <div class="userbox">
+    <div><div class="user-name">Петрова Ирина Викторовна</div><div class="user-pos">Ведущий специалист отдела кадров</div></div>
+    <a class="btn ghost" href="index.html">Выйти</a>
+  </div>
+</header>
+<main class="content">
+<a class="btn link back" href="documents.html">← К списку документов</a>
+<div class="panel">
+  <div class="card-head">
+    <div><div class="muted">Приказ № 4</div><h2>Об утверждении графика отпусков на 2027 год</h2></div>
+    <span class="badge st-draft">Черновик</span>
+  </div>
+  <dl class="props">
+    <dt>Автор</dt><dd>Петрова Ирина Викторовна</dd>
+    <dt>Соавторы</dt><dd>Сидоров Алексей Николаевич</dd>
+    <dt>Утверждающий</dt><dd>Николаев Виктор Петрович</dd>
+    <dt>Текущая версия</dt><dd>2</dd>
+    <dt>Редактирование</dt><dd>документ свободен</dd>
+  </dl>
+  
+  <div class="row"><a class="btn primary" href="edit.html">Редактировать</a><a class="btn primary" href="review.html">Отправить на согласование</a></div>
+  
+</div>
+
+<div class="tabs">
+  <a class="tab" href="#versions">История версий</a>
+  <a class="tab" href="#route">Маршрут согласования</a>
+  <a class="tab" href="#journal">Журнал</a>
+</div>
+<div class="panel panes">
+  <div class="pane" id="versions"><table class="grid compact">
+<thead><tr><th>№</th><th>Файл</th><th>Автор</th><th>Дата</th><th>Размер</th><th>SHA-256</th><th>Комментарий</th><th></th></tr></thead>
+<tbody>
+<tr class="current"><td>2</td><td>Приказ_о_графике_отпусков.docx</td><td>Петрова Ирина Викторовна</td><td>05.12.2026, 23:02</td><td>37 КБ</td><td class="mono">3c2318b5e1a4…</td><td>Исправлены даты отпусков</td><td><a class="btn link" href="#">Скачать</a></td></tr>
+<tr><td>1</td><td>Приказ_о_графике_отпусков.docx</td><td>Петрова Ирина Викторовна</td><td>05.12.2026, 23:01</td><td>37 КБ</td><td class="mono">9f04d27c81b0…</td><td>Первая редакция приказа</td><td><a class="btn link" href="#">Скачать</a></td></tr>
+</tbody></table></div>
+  <div class="pane" id="route"><table class="grid compact"><thead><tr><th>Этап</th><th>Согласующий</th><th>Состояние</th><th>Комментарий</th><th>Дата</th></tr></thead>
+<tbody><tr><td>1</td><td>Хасанова Гульнара Маратовна, Заместитель директора</td><td>Ожидает</td><td></td><td></td></tr><tr><td>2</td><td>Ильин Денис Олегович, Юрисконсульт</td><td>Ожидает</td><td></td><td></td></tr></tbody></table></div>
+  <div class="pane" id="journal"><ul class="journal"><li><span class="muted">05.12.2026, 23:01</span> Петрова Ирина Викторовна. Создана карточка документа</li><li><span class="muted">05.12.2026, 23:01</span> Петрова Ирина Викторовна. Загружена версия 1</li><li><span class="muted">05.12.2026, 23:02</span> Петрова Ирина Викторовна. Загружена версия 2</li></ul></div>
+</div>
+</main>
+<nav class="demo-nav">Экраны макета: <a href="index.html">Вход</a> <a href="documents.html">Список документов</a> <a href="create.html">Создание</a> <a href="document.html">Карточка</a> <a href="edit.html">Загрузка версии</a> <a href="review.html">Согласование</a> <a href="approve.html">Утверждение</a> <a href="approved.html">Утверждённый документ</a></nav>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "docflow-integration",
+  "version": "1.0.0",
+  "description": "Интеграция модуля документооборота и модуля хранения версий документов",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "build": "node scripts/build-web.mjs",
+    "start:storage": "node --env-file-if-exists=.env storage-service/src/server.js",
+    "start:docflow": "node --env-file-if-exists=.env docflow-service/src/server.js",
+    "start": "node scripts/start-all.mjs",
+    "test": "node --test --test-concurrency=1 --test-reporter=spec tests/*.test.js"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}

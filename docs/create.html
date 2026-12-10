@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новый документ. EVISE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="documents.html">EVISE</a>
+  <span class="subtitle">Согласование документов, модули документооборота и хранения версий</span>
+  <div class="userbox">
+    <div><div class="user-name">Петрова Ирина Викторовна</div><div class="user-pos">Ведущий специалист отдела кадров</div></div>
+    <a class="btn ghost" href="index.html">Выйти</a>
+  </div>
+</header>
+<main class="content">
+<form class="panel form" action="document.html" method="get">
+  <h2>Новый документ</h2>
+  <label>Вид документа
+    <select name="kind"><option>Приказ</option><option>Положение</option><option>Служебная записка</option><option>Договор</option></select>
+  </label>
+  <label>Заголовок <input name="title" value="Об утверждении графика отпусков на 2027 год"></label>
+  <fieldset><legend>Соавторы, которые тоже могут вносить правки</legend>
+    <label class="check"><input type="checkbox" checked> Сидоров Алексей Николаевич, Инженер-программист</label>
+  </fieldset>
+  <fieldset><legend>Маршрут согласования, порядок по очередности выбора</legend>
+    <label class="check"><input type="checkbox" checked><span class="order">1</span> Хасанова Гульнара Маратовна, Заместитель директора</label>
+    <label class="check"><input type="checkbox" checked><span class="order">2</span> Ильин Денис Олегович, Юрисконсульт</label>
+  </fieldset>
+  <label>Утверждающий <select><option>Николаев Виктор Петрович, Директор</option></select></label>
+  <div class="row"><button class="btn primary">Создать карточку</button><a class="btn ghost" href="documents.html">Отмена</a></div>
+</form>
+</main>
+<nav class="demo-nav">Экраны макета: <a href="index.html">Вход</a> <a href="documents.html">Список документов</a> <a href="create.html">Создание</a> <a href="document.html">Карточка</a> <a href="edit.html">Загрузка версии</a> <a href="review.html">Согласование</a> <a href="approve.html">Утверждение</a> <a href="approved.html">Утверждённый документ</a></nav>
+</body>
+</html>
